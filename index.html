@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARGA 809 — Ordo Kegelapan</title>
+  <meta name="description" content="Marga 809 — Persaudaraan dalam bayangan. Satu darah, satu sumpah, satu kegelapan." />
+  <link rel="icon" type="image/png" href="assets/emblem.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Ember particles -->
+  <canvas id="embers"></canvas>
+
+  <!-- ══════════ NAVBAR ══════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">
+        <img src="assets/emblem.png" alt="Emblem 809" class="nav-emblem" />
+        <span class="brand-text">MARGA <span class="red">809</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Gerbang</a></li>
+        <li><a href="#tentang">Asal-Usul</a></li>
+        <li><a href="#doktrin">Doktrin</a></li>
+        <li><a href="#hierarki">Hierarki</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#gabung" class="nav-cta">⛧ Bergabung</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <header class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-vignette"></div>
+    <div class="hero-content">
+      <img src="assets/emblem.png" alt="Sigil Marga 809" class="hero-emblem" />
+      <p class="hero-eyebrow">⸸ &nbsp;ORDO TENEBRARUM&nbsp; ⸸</p>
+      <h1 class="hero-title">MARGA <span class="fire-text">809</span></h1>
+      <p class="hero-tagline">"Satu Darah. Satu Sumpah. Satu Kegelapan."</p>
+      <div class="hero-divider">
+        <span class="line"></span><span class="sigil">⛧</span><span class="line"></span>
+      </div>
+      <p class="hero-sub">Persaudaraan yang lahir dari bayangan — terikat oleh kesetiaan abadi,
+        berjalan di antara api dan kabut malam.</p>
+      <div class="hero-actions">
+        <a href="#gabung" class="btn btn-fire">Masuki Lingkaran</a>
+        <a href="#tentang" class="btn btn-ghost">Pelajari Asal-Usul</a>
+      </div>
+    </div>
+    <div class="scroll-hint">▼</div>
+  </header>
+
+  <main>
+    <!-- ══════════ TENTANG ══════════ -->
+    <section class="section" id="tentang">
+      <div class="container reveal">
+        <p class="section-eyebrow">CAPUT I</p>
+        <h2 class="section-title">Asal-Usul <span class="red">Marga</span></h2>
+        <div class="ornament">⸸ ⛧ ⸸</div>
+        <div class="two-col">
+          <div class="col-text">
+            <p class="drop-cap">Dari abu dan bara, Marga 809 bangkit. Bukan sekadar nama — melainkan
+              sumpah yang diukir dalam darah dan bayangan. Angka <strong>8</strong> melambangkan
+              keabadian yang tak berujung, <strong>0</strong> adalah kehampaan tempat segalanya bermula,
+              dan <strong>9</strong> adalah gerbang terakhir sebelum kesempurnaan.</p>
+            <p>Kami bukan kumpulan biasa. Kami adalah keluarga yang dipersatukan oleh malam,
+              ditempa oleh api, dan diikat oleh kesetiaan yang tak bisa diputus oleh dunia fana.
+              Setiap anggota membawa sigil yang sama di dalam jiwanya.</p>
+            <p class="quote">"Non ducor, duco — Kami tidak dipimpin. Kami yang memimpin."</p>
+          </div>
+          <div class="col-stats">
+            <div class="stat-card"><span class="stat-num" data-count="809">0</span><span class="stat-label">Jiwa Terikat</span></div>
+            <div class="stat-card"><span class="stat-num" data-count="13">0</span><span class="stat-label">Lingkaran Dalam</span></div>
+            <div class="stat-card"><span class="stat-num" data-count="666">0</span><span class="stat-label">Ritual Terlaksana</span></div>
+            <div class="stat-card"><span class="stat-num" data-count="1">0</span><span class="stat-label">Sumpah Abadi</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ DOKTRIN ══════════ -->
+    <section class="section section-alt" id="doktrin">
+      <div class="container reveal">
+        <p class="section-eyebrow">CAPUT II</p>
+        <h2 class="section-title">Sembilan <span class="red">Doktrin</span></h2>
+        <div class="ornament">⸸ ⛧ ⸸</div>
+        <div class="doktrin-grid">
+          <article class="doktrin-card"><span class="doktrin-num">I</span><h3>Kesetiaan Mutlak</h3><p>Darah marga lebih pekat dari air dunia. Pengkhianatan adalah dosa yang tak terampuni.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">II</span><h3>Keheningan</h3><p>Rahasia lingkaran mati bersama pemiliknya. Yang di dalam, tetap di dalam.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">III</span><h3>Kekuatan Diri</h3><p>Jangan menunggu diselamatkan. Bangkit dengan kekuatanmu sendiri — atau tenggelam.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">IV</span><h3>Balas Setimpal</h3><p>Hormat dibalas hormat. Yang menabur duri pada marga, akan menuai badai.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">V</span><h3>Pengetahuan</h3><p>Cahaya sejati ada dalam pengetahuan terlarang. Teruslah mencari, teruslah lapar.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">VI</span><h3>Tanpa Topeng</h3><p>Di dalam lingkaran, tanggalkan kepalsuan. Marga menerima dirimu yang sesungguhnya.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">VII</span><h3>Api Ambisi</h3><p>Padamkan keraguan, nyalakan ambisi. Dunia tunduk pada mereka yang berani.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">VIII</span><h3>Lindungi yang Lemah</h3><p>Kekuatan tanpa perlindungan bagi saudara adalah kesia-siaan belaka.</p></article>
+          <article class="doktrin-card"><span class="doktrin-num">IX</span><h3>Keabadian</h3><p>Tubuh boleh fana, tetapi nama dan sumpah 809 hidup selamanya.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ HIERARKI ══════════ -->
+    <section class="section" id="hierarki">
+      <div class="container reveal">
+        <p class="section-eyebrow">CAPUT III</p>
+        <h2 class="section-title">Hierarki <span class="red">Kegelapan</span></h2>
+        <div class="ornament">⸸ ⛧ ⸸</div>
+        <div class="hierarki-list">
+          <div class="rank-card rank-1">
+            <div class="rank-sigil">⛧</div>
+            <div class="rank-body">
+              <h3>Sang Patriark — <span class="rank-title">Overlord</span></h3>
+              <p>Pemegang takhta bayangan. Suaranya adalah hukum, keputusannya adalah takdir marga.</p>
+            </div>
+          </div>
+          <div class="rank-card rank-2">
+            <div class="rank-sigil">⸸</div>
+            <div class="rank-body">
+              <h3>Dewan Tiga Belas — <span class="rank-title">Inner Circle</span></h3>
+              <p>Tiga belas jiwa terpilih yang menjaga rahasia terdalam dan memimpin setiap ritual.</p>
+            </div>
+          </div>
+          <div class="rank-card rank-3">
+            <div class="rank-sigil">☿</div>
+            <div class="rank-body">
+              <h3>Para Pembawa Api — <span class="rank-title">Flamebearer</span></h3>
+              <p>Tangan kanan dewan. Mereka menyebarkan pengaruh marga ke setiap penjuru malam.</p>
+            </div>
+          </div>
+          <div class="rank-card rank-4">
+            <div class="rank-sigil">☽</div>
+            <div class="rank-body">
+              <h3>Anak-Anak Bayangan — <span class="rank-title">Shadowborn</span></h3>
+              <p>Anggota penuh yang telah melewati ritual sumpah dan menyandang sigil 809.</p>
+            </div>
+          </div>
+          <div class="rank-card rank-5">
+            <div class="rank-sigil">✧</div>
+            <div class="rank-body">
+              <h3>Para Pencari — <span class="rank-title">Initiate</span></h3>
+              <p>Jiwa-jiwa baru yang masih diuji kesetiaannya di gerbang lingkaran luar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ GALERI ══════════ -->
+    <section class="section section-alt" id="galeri">
+      <div class="container reveal">
+        <p class="section-eyebrow">CAPUT IV</p>
+        <h2 class="section-title">Galeri <span class="red">Bayangan</span></h2>
+        <div class="ornament">⸸ ⛧ ⸸</div>
+        <div class="galeri-grid">
+          <figure class="galeri-item"><img src="assets/emblem.png" alt="Sigil Marga 809" loading="lazy" /><figcaption>Sigil Agung 809</figcaption></figure>
+          <figure class="galeri-item"><img src="assets/hero-bg.jpg" alt="Katedral Kegelapan" loading="lazy" /><figcaption>Katedral Kegelapan</figcaption></figure>
+          <figure class="galeri-item"><img src="assets/gallery-ritual.jpg" alt="Ritual Lingkaran Api" loading="lazy" /><figcaption>Ritual Lingkaran Api</figcaption></figure>
+          <figure class="galeri-item"><img src="assets/gallery-throne.jpg" alt="Takhta Bayangan" loading="lazy" /><figcaption>Takhta Bayangan</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════ GABUNG ══════════ -->
+    <section class="section section-join" id="gabung">
+      <div class="container reveal">
+        <p class="section-eyebrow">CAPUT V</p>
+        <h2 class="section-title">Masuki <span class="red">Lingkaran</span></h2>
+        <div class="ornament">⸸ ⛧ ⸸</div>
+        <p class="join-intro">Gerbang tidak terbuka untuk semua orang. Hanya jiwa yang berani
+          mengikat sumpah yang layak menyandang nama <strong>809</strong>. Tuliskan namamu —
+          dan biarkan kegelapan menilai.</p>
+        <form class="join-form" id="joinForm">
+          <div class="form-row">
+            <label>Nama dalam Bayangan
+              <input type="text" name="nama" placeholder="Nama atau alias-mu…" required />
+            </label>
+            <label>Gerbang Komunikasi
+              <input type="email" name="email" placeholder="email@kegelapan.id" required />
+            </label>
+          </div>
+          <label>Sumpahmu
+            <textarea name="pesan" rows="4" placeholder="Mengapa engkau layak berdiri di dalam lingkaran 809?" required></textarea>
+          </label>
+          <button type="submit" class="btn btn-fire btn-wide">⛧ &nbsp;Ikat Sumpahku&nbsp; ⛧</button>
+          <p class="form-status" id="formStatus"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <img src="assets/emblem.png" alt="Emblem 809" class="footer-emblem" />
+    <p class="footer-motto">"Ex tenebris, lux nostra" — Dari kegelapan, cahaya kami.</p>
+    <div class="footer-links">
+      <a href="#home">Gerbang</a><span>·</span>
+      <a href="#tentang">Asal-Usul</a><span>·</span>
+      <a href="#doktrin">Doktrin</a><span>·</span>
+      <a href="#hierarki">Hierarki</a><span>·</span>
+      <a href="#gabung">Bergabung</a>
+    </div>
+    <p class="footer-copy">⸸ MARGA 809 © MMXXVI — Semua jiwa dilindungi sumpah ⸸</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
